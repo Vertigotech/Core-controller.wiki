@@ -1,6 +1,11 @@
 Welcome to the Core-controller wiki!
 
+
+
 ![](http://i.imgur.com/NqJSTOE.png)
+
+
+
 
 Core controller is a CNC controller board that we designed for our CNC machine, Vertigo CNC. Initially when we first started we created a CNC using the arduino uno and grbl shield and it worked well but we still wanted to improve on this design and make it as accurate as possible.
 So we jumped from an 8 bit processor to a 32 bit processor by running our machine on an AZTEEG 3D printer shield and flashing the CNC optimised version of Smoothieware.

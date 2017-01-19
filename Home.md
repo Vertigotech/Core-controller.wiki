@@ -14,4 +14,5 @@ So we jumped from an 8 bit processor to a 32 bit processor by running our machin
 By creating the Vertigo Control board we were able to stream line the design and use only what we required but still have the functionality of the Smoothieboard, by creating different shields for our board. Currently we have developed a CNC/laser engraver shield that has been made to be as easy to use with screw terminals rather than crimps and access to all the features of the DRV8825 silent stepper drivers.
  
 
+![](http://i.imgur.com/sCifjI8.png)
 
